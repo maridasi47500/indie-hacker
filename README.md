@@ -1,5 +1,11 @@
 🧭 Le Manifeste de l'"Indie Hacker" au Féminin
-
+- usual action : publier sur le déveloper web
+- publier un repository
+- unusual action : utiliser un hashtag #indie #hacker #woman
+- dire ton histoire comment tu prends ton indépendance, quitte ton milieu
+- la signification tu framework que tu as choisis pour toi : exemple : rails voyage
+- python nature, le jour le jour etc.
+- 
 Ton parcours se définit par une quête d'indépendance radicale, mêlant maîtrise technique et soif d'exploration.
 🛠️ L'Objectif Technique
 
